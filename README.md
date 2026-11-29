@@ -1,6 +1,6 @@
 # claude-skills
 
-Skills for Claude Code: video making, coding workflow, and design/web tools. They live in `.claude/skills/`, so Claude Code loads them in any session opened on this repo.
+Skills for Claude Code: video making, coding workflow, design/web tools, and planning helpers. They live in `.claude/skills/`, so Claude Code loads them in any session opened on this repo.
 
 To use them everywhere on your own computer, copy them to your user skills folder:
 
@@ -20,11 +20,13 @@ cp -r .claude/skills/* ~/.claude/skills/
 | `d3js` (loads as `d3-viz`) | [chrisvoncsefalvay/claude-d3js-skill](https://github.com/chrisvoncsefalvay/claude-d3js-skill) | No license stated by the author |
 | `web-asset-generator` | [alonw0/web-asset-generator](https://github.com/alonw0/web-asset-generator) | MIT |
 | `playwright-skill` | [lackeyjb/playwright-skill](https://github.com/lackeyjb/playwright-skill) | MIT |
+| `grill-me`, `grilling`, `handoff` | [mattpocock/skills](https://github.com/mattpocock/skills) | MIT |
 
 - `explainroo` runs its tool with `npx --yes explainroo`, so it needs Node.js.
 - `onetake` scripts need Python 3 and Node.js. Its rendered example videos (`cases/*/*.mp4`) were left out to keep the repo small; the example compositions are included.
 - `remotion-best-practices` is the entry point that routes to the other Remotion skills.
 - Superpowers is copied as plain skills. Its plugin also adds a session-start hook that loads `using-superpowers` automatically; for that, install the plugin with `/plugin marketplace add obra/superpowers-marketplace` instead.
 - `playwright-skill` runs `npm run setup` in its folder on first use (installs Playwright and Chromium). `web-asset-generator` needs Python 3 with Pillow.
+- `grill-me` and `handoff` only run when you call them yourself (`/grill-me`, `/handoff`). `grilling` can also start on its own when you ask to be grilled or stress-tested.
 
-Picked from [awesome-claude-video-skills](https://github.com/zhuyansen/awesome-claude-video-skills) and [awesome-claude-skills](https://github.com/travisvn/awesome-claude-skills).
+Picked from [awesome-claude-video-skills](https://github.com/zhuyansen/awesome-claude-video-skills) and [awesome-claude-skills](https://github.com/travisvn/awesome-claude-skills), plus three from [mattpocock/skills](https://github.com/mattpocock/skills).
