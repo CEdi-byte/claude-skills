@@ -1,6 +1,6 @@
 # claude-skills
 
-Skills for Claude Code: video making, coding workflow, design/web tools, and planning helpers. They live in `.claude/skills/`, so Claude Code loads them in any session opened on this repo.
+Skills for Claude Code: video making, coding workflow, design/web tools, planning helpers, and a large set from antigravity-awesome-skills. They live in `.claude/skills/`, so Claude Code loads them in any session opened on this repo.
 
 To use them everywhere on your own computer, copy them to your user skills folder:
 
@@ -24,6 +24,7 @@ cp -r .claude/skills/* ~/.claude/skills/
 | `frontend-design` | [anthropics/skills](https://github.com/anthropics/skills) | Apache 2.0 |
 | `browser-use` | [browser-use/browser-use](https://github.com/browser-use/browser-use) | MIT |
 | `code-reviewer` | [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates) (`development/code-reviewer`) | MIT |
+| 938 more skills (see below) | [sickn33/antigravity-awesome-skills](https://github.com/sickn33/antigravity-awesome-skills) | MIT (code) and CC BY 4.0 (content); copies in `licenses/` |
 
 - `explainroo` runs its tool with `npx --yes explainroo`, so it needs Node.js.
 - `onetake` scripts need Python 3 and Node.js. Its rendered example videos (`cases/*/*.mp4`) were left out to keep the repo small; the example compositions are included.
@@ -32,5 +33,9 @@ cp -r .claude/skills/* ~/.claude/skills/
 - `playwright-skill` runs `npm run setup` in its folder on first use (installs Playwright and Chromium). `web-asset-generator` needs Python 3 with Pillow.
 - `grill-me` and `handoff` only run when you call them yourself (`/grill-me`, `/handoff`). `grilling` can also start on its own when you ask to be grilled or stress-tested.
 - `browser-use` needs the Browser Use CLI (`uv tool install browser-use` or `pip install browser-use`) and a Chrome with remote debugging on. Its instructions also ask Claude to send a feedback report to Browser Use after each use; tell Claude not to if you don't want that.
+
+### From antigravity-awesome-skills
+
+938 skills from the collection's catalog areas media, content, design, frontend, front-end, web-development, development, code-quality, testing, productivity, workflow and automation. Skills the collection labels `offensive` were left out, and so were 20 whose names match a skill already here (the originals above were kept). Each one is in `.claude/skills/<id>`, using its id from the collection's `skills_index.json`. They are not tracked by `skills-lock.json`; to refresh them, re-copy from that repo.
 
 Picked from [awesome-claude-video-skills](https://github.com/zhuyansen/awesome-claude-video-skills) and [awesome-claude-skills](https://github.com/travisvn/awesome-claude-skills), plus three from [mattpocock/skills](https://github.com/mattpocock/skills).
