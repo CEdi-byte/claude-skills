@@ -23,6 +23,7 @@ cp -r .claude/skills/* ~/.claude/skills/
 | `grill-me`, `grilling`, `handoff` | [mattpocock/skills](https://github.com/mattpocock/skills) | MIT |
 | `frontend-design` | [anthropics/skills](https://github.com/anthropics/skills) | Apache 2.0 |
 | `browser-use` | [browser-use/browser-use](https://github.com/browser-use/browser-use) | MIT |
+| `code-reviewer` | [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates) (`development/code-reviewer`) | MIT |
 
 - `explainroo` runs its tool with `npx --yes explainroo`, so it needs Node.js.
 - `onetake` scripts need Python 3 and Node.js. Its rendered example videos (`cases/*/*.mp4`) were left out to keep the repo small; the example compositions are included.
