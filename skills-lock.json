@@ -9,6 +9,14 @@
       "computedHash": "a7424777b7f81e3eb9b4556d29fe233553736d8255780d3e1feea190fef61fef",
       "installMode": "copy"
     },
+    "browser-use": {
+      "source": "browser-use/browser-use",
+      "commit": "456ff150afb8fd09fc32db1a0d4d64bd85c505cd",
+      "sourceType": "github",
+      "skillPath": "skills/browser-use/SKILL.md",
+      "computedHash": "48dd92dd38f86d7dc384c2146c44e41a104a276ca325f26873f913dda6b78c2d",
+      "installMode": "copy"
+    },
     "diagnosing-superpowers": {
       "source": "obra/superpowers",
       "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
